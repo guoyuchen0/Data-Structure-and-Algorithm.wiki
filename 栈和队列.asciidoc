@@ -1,4 +1,5 @@
 设计一个有getMin功能的栈
+----
 public class MyStack1 {
 	public Stack<Integer> stackData;
 	public Stack<Integer> stackMin;
@@ -35,3 +36,4 @@ public class MyStack1 {
 		return this.stackMin.peek();
 	}
 }
+----
